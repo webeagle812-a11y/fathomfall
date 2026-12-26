@@ -1,5 +1,5 @@
 // Keeps the game playable offline: fresh copy when online, saved copy otherwise.
-const CACHE = 'fathomfall-2';
+const CACHE = 'fathomfall-3';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
